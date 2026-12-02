@@ -1,0 +1,62 @@
+section {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.img-galeria {
+  width: 22%;
+  margin-bottom: 10px;
+}
+
+/* Estilos para el modelo (Modal) */
+.modelo {
+  position: fixed;
+  z-index: 10000000;
+  background: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+}
+
+.img-modelo {
+  width: 450px;
+  max-width: 100%;
+  display: block;
+  margin: auto;
+}
+
+.cerrar {
+    align-self: flex-start; /* Hace que suba a la esquina superior derecha */
+    font-size: 40px;
+    color: white;
+    background: black;
+    width: 35px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Media Queries para Tablets */
+@media only screen and (max-width: 980px) {
+  section {
+    width: 90%;
+  }
+  .img-galeria {
+    width: 45%;
+  }
+}
+
+/* Media Queries para Celulares */
+@media only screen and (max-width: 480px) {
+  section {
+    width: 98%;
+  }
+  .img-galeria {
+    width: 100%;
+  }
+}
